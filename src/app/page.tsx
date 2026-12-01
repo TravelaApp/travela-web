@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { AppScreens } from "@/components/AppScreens";
+import { NightlifeShowcase } from "@/components/NightlifeShowcase";
 import { DestinationCard } from "@/components/DestinationCard";
 import { Icon } from "@/components/icons";
 import { SectionHeading, Stat } from "@/components/ui";
@@ -174,6 +175,8 @@ export default function HomePage() {
       </section>
 
       <AppScreens />
+
+      <NightlifeShowcase />
 
       <section className="mx-auto max-w-6xl px-5 py-16">
         <SectionHeading

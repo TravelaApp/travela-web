@@ -117,6 +117,21 @@ export const webVsApp = {
     "The full experience: offline lists, stamping, trips, events, search, and sync when you sign in. That is what we are shipping on Android.",
 } as const;
 
+/** Homepage night-out teaser — clubs and passes live only in the app. */
+export const nightlifeShowcase = {
+  eyebrow: "In the Android app",
+  title: "Night out, without a second theme",
+  body:
+    "Curated clubs and rooftops in Nairobi, the coast, Kisumu, Nakuru and Diani show up on Discover like any other place — with a night pass, cover notes and moon pins on your map. The site is a preview; plans, reminders and the full pass open in Travela.",
+  bullets: [
+    "A Night out rail on Discover in flagship counties — no digging through Filters.",
+    "A venue pass per club: door policy, peak nights, directions and add to your night list.",
+    "Weekend reminders when you save a spot; logging a night out drops a moon pin, not a county stamp.",
+  ],
+  disclaimer:
+    "Line-ups, cover and hours change — always confirm on the night. Details and search are in the app.",
+} as const;
+
 export const privacy = [
   {
     icon: "shield" as const,
