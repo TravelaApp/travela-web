@@ -19,6 +19,8 @@ npm ci
 npm run dev
 ```
 
+`npm ci` runs `prepare`, which points Git at `.githooks` so commit messages drop `Co-authored-by: Cursor` lines when the agent commits. To enable manually: `git config core.hooksPath .githooks`.
+
 Open <http://localhost:3000>. The website's source is under `src/`; edit `src/app/page.tsx` for the homepage. The development server may also load a workspace-level `.env` from the parent directory; keep all credentials out of Git.
 
 Useful commands:
